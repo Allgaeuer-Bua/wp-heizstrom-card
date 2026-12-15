@@ -1,0 +1,6 @@
+{
+  "name": "WP Heizstrom Card",
+  "filename": "wp-heizstrom-card.js",
+  "render_readme": true,
+  "homeassistant": "2024.6.0"
+}
